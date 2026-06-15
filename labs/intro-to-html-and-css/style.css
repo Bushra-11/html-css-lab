@@ -27,3 +27,6 @@ text-decoration: none;
 span {
     color: rgb(244, 190, 190);
 }
+
+img { display: block; margin: 0 auto; }
+
