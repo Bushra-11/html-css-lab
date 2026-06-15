@@ -1,0 +1,29 @@
+body{
+    background-color: rgb(67, 65, 65);
+    border: 2px solid rgb(94, 89, 89);
+}
+h1 , nav ,h2 , p{
+    text-align: center;
+    color: white;
+}
+
+.footer {
+ color:green;
+}
+
+p {
+    line-height: 1.75;
+}
+
+#about-me {
+color: white;
+text-decoration: none;
+}
+
+#resume {
+    color:green;
+}
+
+span {
+    color: rgb(244, 190, 190);
+}
